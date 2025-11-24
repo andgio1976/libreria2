@@ -1,0 +1,98 @@
+[
+{
+"id": 1,
+"titolo": "Storia d'Italia",
+"autore": "Indro Montanelli",
+"genere": "Storia",
+"prezzo": 25.90,
+"copertina": "[https://example.com/copertina1.jpg](https://example.com/copertina1.jpg)"
+},
+{
+"id": 2,
+"titolo": "Le Origini del Medioevo",
+"autore": "Jacques Le Goff",
+"genere": "Storia medievale",
+"prezzo": 30.50,
+"copertina": "[https://example.com/copertina2.jpg](https://example.com/copertina2.jpg)"
+},
+{
+"id": 3,
+"titolo": "La Seconda Guerra Mondiale",
+"autore": "Antony Beevor",
+"genere": "Storia moderna",
+"prezzo": 28.00,
+"copertina": "[https://example.com/copertina3.jpg](https://example.com/copertina3.jpg)"
+},
+{
+"id": 4,
+"titolo": "L'arte del Rinascimento",
+"autore": "Gombrich",
+"genere": "Arte e storia",
+"prezzo": 32.00,
+"copertina": "[https://example.com/copertina4.jpg](https://example.com/copertina4.jpg)"
+},
+{
+"id": 5,
+"titolo": "Viaggio nel tempo degli antichi",
+"autore": "Mary Beard",
+"genere": "Storia antica",
+"prezzo": 27.50,
+"copertina": "[https://example.com/copertina5.jpg](https://example.com/copertina5.jpg)"
+},
+{
+"id": 6,
+"titolo": "Storia delle religioni",
+"autore": "Karen Armstrong",
+"genere": "Religione",
+"prezzo": 26.00,
+"copertina": "[https://example.com/copertina6.jpg](https://example.com/copertina6.jpg)"
+},
+{
+"id": 7,
+"titolo": "L'età delle rivoluzioni",
+"autore": "Eric Hobsbawm",
+"genere": "Storia moderna",
+"prezzo": 29.00,
+"copertina": "[https://example.com/copertina7.jpg](https://example.com/copertina7.jpg)"
+},
+{
+"id": 8,
+"titolo": "Roma antica",
+"autore": "Theodor Mommsen",
+"genere": "Storia antica",
+"prezzo": 31.00,
+"copertina": "[https://example.com/copertina8.jpg](https://example.com/copertina8.jpg)"
+},
+{
+"id": 9,
+"titolo": "La grande guerra",
+"autore": "John Keegan",
+"genere": "Storia contemporanea",
+"prezzo": 24.50,
+"copertina": "[https://example.com/copertina9.jpg](https://example.com/copertina9.jpg)"
+},
+{
+"id": 10,
+"titolo": "Storia del mondo moderno",
+"autore": "Paul Johnson",
+"genere": "Storia moderna",
+"prezzo": 33.00,
+"copertina": "[https://example.com/copertina10.jpg](https://example.com/copertina10.jpg)"
+},
+{
+"id": 11,
+"titolo": "Filosofia della storia",
+"autore": "Georg Wilhelm Hegel",
+"genere": "Filosofia",
+"prezzo": 22.00,
+"copertina": "[https://example.com/copertina11.jpg](https://example.com/copertina11.jpg)"
+},
+{
+"id": 12,
+"titolo": "Storie di popoli antichi",
+"autore": "Herodoto",
+"genere": "Storia antica",
+"prezzo": 28.50,
+"copertina": "[https://example.com/copertina12.jpg](https://example.com/copertina12.jpg)"
+}
+]
